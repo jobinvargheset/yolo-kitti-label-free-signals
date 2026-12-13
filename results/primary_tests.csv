@@ -1,0 +1,10 @@
+id,test,estimate,ci_lo,ci_hi,p,p_holm,significant_holm
+P1,"AP50 car - pedestrian (yolov8n, cluster bootstrap over sequences)",0.27829513712323684,0.1943356049175914,0.4226351803033723,0.0005,0.003,True
+P2,"AP50 car - cyclist (yolov8n, cluster bootstrap over sequences)",0.7896146891108519,0.6182934825647254,0.8681193269621623,0.0005,0.003,True
+P3,Spearman TSS vs GT recall@0.25 over seq x class units (n=25),0.14846153846153848,,,0.4787936059036386,0.9575872118072772,False
+P4a,"detector TSS: pedestrian vs car, adjusted for log(box height) (cluster-robust)",-0.1697759809032593,-0.2180622057821321,-0.12148975602438648,5.528523893863381e-12,4.4228191150907045e-11,True
+P4b,"detector TSS: cyclist vs car, adjusted for log(box height) (cluster-robust)",-0.0007046999800772117,-0.0504280170072154,0.04901861704706098,0.9778396572771378,0.9778396572771378,False
+P5,AUROC of flip-TTA uncertainty for FP vs TP (cluster bootstrap),0.7156523499972172,0.6926305549245534,0.7516834011921172,0.0005,0.003,True
+P6,"insertion AUC Eigen-CAM - random (Wilcoxon, n=300)",0.032624815683811946,,,0.0005388072290180231,0.003,True
+P7,"deletion AUC Eigen-CAM - random (Wilcoxon, n=300)",0.04831413603387772,,,8.069975689979399e-07,5.6489829829855795e-06,True
+P8,Eigen-CAM insertion AUC car vs VRU (Mann-Whitney),0.23856147336773575,,,1.4058425078308853e-23,1.2652582570477967e-22,True

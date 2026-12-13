@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for: Do label-free signals show where YOLO detectors fail on pedestrians and cyclists? An evaluation with ground truth on KITTI"
+type: software
+license: MIT
+version: "1.0.0"
+authors:
+  - family-names: "Varghese"
+    given-names: "Jobin"
+    orcid: "https://orcid.org/0000-0001-6770-6014"
+    affiliation: "Villa College"
+repository-code: "https://github.com/jobinvargheset/yolo-kitti-label-free-signals"
+keywords:
+  - "object detection"
+  - "YOLO"
+  - "pedestrian detection"
+  - "cyclist detection"
+  - "KITTI"
+  - "temporal stability"
+  - "test-time augmentation"
+  - "Eigen-CAM"
+  - "negative results"
+preferred-citation:
+  type: article
+  title: "Do label-free signals show where YOLO detectors fail on pedestrians and cyclists? An evaluation with ground truth on KITTI"
+  authors:
+    - family-names: "Varghese"
+      given-names: "Jobin"
+      orcid: "https://orcid.org/0000-0001-6770-6014"
+  status: unpublished

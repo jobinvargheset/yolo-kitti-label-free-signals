@@ -1,0 +1,26 @@
+{
+  "upload_type": "software",
+  "title": "Code for: Do label-free signals show where YOLO detectors fail on pedestrians and cyclists? An evaluation with ground truth on KITTI",
+  "description": "Code, written design, saved detections and tracks, and analysis results for the article \"Do label-free signals show where YOLO detectors fail on pedestrians and cyclists? An evaluation with ground truth on KITTI\" (unpublished manuscript). KITTI images and annotations, and the detector weights, are not included.",
+  "creators": [
+    {
+      "name": "Varghese, Jobin",
+      "affiliation": "Villa College",
+      "orcid": "0000-0001-6770-6014"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "object detection",
+    "YOLO",
+    "pedestrian detection",
+    "cyclist detection",
+    "KITTI",
+    "temporal stability",
+    "test-time augmentation",
+    "Eigen-CAM",
+    "negative results"
+  ],
+  "language": "eng"
+}

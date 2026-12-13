@@ -1,0 +1,28 @@
+22:25:30 [0.00h] SMOKE=False KITTI=/kaggle/input/datasets/leducnhuan/kitti-tracking/kitti_tracking seqs=21 device=0 torch=2.11.0+cu130
+22:25:34 [0.00h] GT: 65301 boxes, valid 43829; by type {'Car': 17837, 'DontCare': 10453, 'Pedestrian': 9668, 'Van': 1815, 'Cyclist': 1795, 'Truck': 978, 'Misc': 678, 'Person': 367, 'Tram': 238}
+22:35:46 [0.17h]   dets yolov8n: 259760 boxes, median 2.5 ms
+22:37:03 [0.20h]   tta yolov8n: 37152 boxes
+22:38:59 [0.23h]   tracks yolov8n: 40626 boxes
+22:41:43 [0.27h]   dets yolov8s: 215856 boxes, median 4.6 ms
+22:43:02 [0.29h]   tta yolov8s: 41364 boxes
+22:44:58 [0.33h]   tracks yolov8s: 47526 boxes
+22:47:26 [0.37h]   dets yolo11n: 253807 boxes, median 2.3 ms
+22:48:41 [0.39h]   tta yolo11n: 37268 boxes
+22:50:46 [0.42h]   tracks yolo11n: 39957 boxes
+22:53:12 [0.46h]   dets yolo26n: 238471 boxes, median 2.3 ms
+22:54:30 [0.49h]   tta yolo26n: 32937 boxes
+22:56:40 [0.52h]   tracks yolo26n: 36245 boxes
+22:58:30 [0.55h]   faithfulness car: 100 detections
+23:00:03 [0.58h]   faithfulness person: 100 detections
+23:01:35 [0.60h]   faithfulness bicycle: 100 detections
+23:03:41 [0.64h]   dets yolov8n_320: 152294 boxes, median 0.8 ms
+23:07:22 [0.70h]   dets yolov8n_480: 220070 boxes, median 1.7 ms
+23:13:20 [0.80h]   dets yolov8n_960: 315074 boxes, median 4.4 ms
+23:18:15 [0.88h]   dets yolov8n_1280: 350510 boxes, median 5.8 ms
+23:22:12 [0.95h]   dets yolo26n_320: 153649 boxes, median 0.9 ms
+23:25:53 [1.01h]   dets yolo26n_480: 209697 boxes, median 1.3 ms
+23:31:53 [1.11h]   dets yolo26n_960: 263996 boxes, median 4.5 ms
+23:37:05 [1.20h]   dets yolo26n_1280: 287057 boxes, median 5.8 ms
+23:39:47 [1.24h] Intel video done
+00:33:32 [2.14h] analysis written
+00:33:32 [2.14h] ALL DONE

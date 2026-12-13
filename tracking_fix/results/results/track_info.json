@@ -1,0 +1,31 @@
+{
+ "ultralytics": "8.4.236",
+ "torch": "2.11.0+cpu",
+ "device": "cpu",
+ "guard": {
+  "yolov8n": {
+   "ranked": 0.044441329034067015,
+   "median_length": 12.0,
+   "median_iou": 0.8022279711704006,
+   "tracks": 1319
+  },
+  "yolov8s": {
+   "ranked": 0.0490560837811768,
+   "median_length": 12.0,
+   "median_iou": 0.7981257593514763,
+   "tracks": 1523
+  },
+  "yolo11n": {
+   "ranked": 0.043870785724361684,
+   "median_length": 12.0,
+   "median_iou": 0.8039941131171211,
+   "tracks": 1295
+  },
+  "yolo26n": {
+   "ranked": 0.05684682161859423,
+   "median_length": 13.0,
+   "median_iou": 0.8092975793734969,
+   "tracks": 1187
+  }
+ }
+}

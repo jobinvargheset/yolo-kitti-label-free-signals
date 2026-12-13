@@ -1,0 +1,2 @@
+# Do not use these files for tracking results
+In this run the tracker was reset on every KITTI frame. `tracks_*.csv.gz`, `tss_pairs_yolo*.csv.gz`, `units.csv` and, in `SUMMARY.md` and `primary_tests.csv`, **P3, P4a, P4b and the detector TSS table are invalid**. P7 is significant in the *wrong* direction (Eigen-CAM deletion AUC is higher, which is worse, than for random maps). Details: `../tracking_fix/FIX_NOTE.md`.

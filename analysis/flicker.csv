@@ -1,0 +1,13 @@
+model,cls,flicker,hit_rate,n
+yolo11n,car,0.0819,0.8513,509
+yolo11n,cyclist,0.1141,0.2135,36
+yolo11n,pedestrian,0.1957,0.588,165
+yolo26n,car,0.0848,0.8419,509
+yolo26n,cyclist,0.1051,0.2146,36
+yolo26n,pedestrian,0.1826,0.5733,165
+yolov8n,car,0.0731,0.865,509
+yolov8n,cyclist,0.1224,0.2176,36
+yolov8n,pedestrian,0.2061,0.598,165
+yolov8s,car,0.0559,0.9105,509
+yolov8s,cyclist,0.1112,0.3,36
+yolov8s,pedestrian,0.1772,0.6845,165

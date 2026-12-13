@@ -1,0 +1,26 @@
+[{"stream_name":"stderr","time":8.914277249,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.914336165,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.914343814,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.914348998,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.713775262,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.713813773,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.713845226,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.713851468,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":22.746927885,"data":"Creating new Ultralytics Settings v0.0.8 file ✅ \n"}
+,{"stream_name":"stdout","time":22.746962236999998,"data":"View Ultralytics Settings with 'yolo settings' or at '/root/.config/Ultralytics/settings.json'\n"}
+,{"stream_name":"stdout","time":22.746968417,"data":"Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings\n"}
+,{"stream_name":"stdout","time":31.638768019,"data":"\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8n.pt to 'yolov8n.pt': 100% ━━━━━━━━━━━━ 6.2MB 92.1MB/s 0.1s\n"}
+,{"stream_name":"stdout","time":284.853209729,"data":"[0.07h] {'n': 20, 'full_image_ok': 1.0, 'v1_ins': 2.3337242011089998e-07, 'v1_del': 3.4875585142035703e-07, 'rand_ins': 2.6463146509531077e-07, 'rand_del': 1.701758503835915e-07, 'zero_share': 0.416}\n"}
+,{"stream_name":"stdout","time":1219.818396823,"data":"[0.33h] {'n': 100, 'full_image_ok': 0.98, 'v1_ins': 3.131809235279448e-07, 'v1_del': 4.1357047859957863e-07, 'rand_ins': 2.652100846295413e-07, 'rand_del': 2.500213534262219e-07, 'zero_share': 0.416}\n"}
+,{"stream_name":"stdout","time":2365.724209875,"data":"[0.65h] {'n': 200, 'full_image_ok': 0.985, 'v1_ins': 2.949041874311664e-07, 'v1_del': 3.017911315572608e-07, 'rand_ins': 2.346509694606258e-07, 'rand_del': 2.3068316284957646e-07, 'zero_share': 0.416}\n"}
+,{"stream_name":"stdout","time":3510.69327938,"data":"[0.97h] {'n': 300, 'full_image_ok': 0.9866666666666667, 'v1_ins': 2.8575041892409114e-07, 'v1_del': 3.111290335366945e-07, 'rand_ins': 2.535183430286275e-07, 'rand_del': 2.3653721811789374e-07, 'zero_share': 0.416}\n"}
+,{"stream_name":"stdout","time":3510.694395722,"data":"[0.97h] ALL DONE\n"}
+,{"stream_name":"stderr","time":3516.252637207,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3516.252677968,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3516.450420024,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3516.450453557,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3517.408148766,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3517.508713394,"data":"[NbConvertApp] Writing 45373 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3520.943169116,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3521.701120157,"data":"[NbConvertApp] Writing 362463 bytes to __results__.html\n"}
+]

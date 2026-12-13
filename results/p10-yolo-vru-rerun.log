@@ -1,0 +1,64 @@
+[{"stream_name":"stderr","time":7.31080475,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.310857968,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.310864158,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.310868611,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.9302684,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.9303158830000005,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.930321554,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.930325616,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":30.837491922,"data":"22:25:30 [0.00h] SMOKE=False KITTI=/kaggle/input/datasets/leducnhuan/kitti-tracking/kitti_tracking seqs=21 device=0 torch=2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":31.174638889,"data":"Creating new Ultralytics Settings v0.0.8 file ✅ \n"}
+,{"stream_name":"stdout","time":31.174668367,"data":"View Ultralytics Settings with 'yolo settings' or at '/root/.config/Ultralytics/settings.json'\n"}
+,{"stream_name":"stdout","time":31.174674428,"data":"Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings\n"}
+,{"stream_name":"stdout","time":34.630030436,"data":"22:25:34 [0.00h] GT: 65301 boxes, valid 43829; by type {'Car': 17837, 'DontCare': 10453, 'Pedestrian': 9668, 'Van': 1815, 'Cyclist': 1795, 'Truck': 978, 'Misc': 678, 'Person': 367, 'Tram': 238}\n"}
+,{"stream_name":"stdout","time":35.285653694,"data":"\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8n.pt to 'yolov8n.pt': 11% ━─────────── 752.0KB/6.2MB 7.3MB/s 0.1s\u003c0.8s\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8n.pt to 'yolov8n.pt': 32% ━━━╸──────── 2.0/6.2MB 12.7MB/s 0.2s\u003c0.3s\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8n.pt to 'yolov8n.pt': 64% ━━━━━━━╸──── 4.0/6.2MB 20.1MB/s 0.3s\u003c0.1s\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8n.pt to 'yolov8n.pt': 100% ━━━━━━━━━━━━ 6.2MB 16.6MB/s 0.4s\n"}
+,{"stream_name":"stdout","time":646.919214035,"data":"22:35:46 [0.17h]   dets yolov8n: 259760 boxes, median 2.5 ms\n"}
+,{"stream_name":"stdout","time":723.994974442,"data":"22:37:03 [0.20h]   tta yolov8n: 37152 boxes\n"}
+,{"stream_name":"stdout","time":723.995016085,"data":"\u001b[31m\u001b[1mrequirements:\u001b[0m Ultralytics requirement ['lap\u003e=0.5.12'] not found, attempting AutoUpdate...\n"}
+,{"stream_name":"stdout","time":724.733729012,"data":"Using Python 3.13.16 environment at: /usr\n"}
+,{"stream_name":"stdout","time":724.733752,"data":"Resolved 2 packages in 313ms\n"}
+,{"stream_name":"stdout","time":724.733757466,"data":"Downloading lap (1.7MiB)\n"}
+,{"stream_name":"stdout","time":724.733761753,"data":" Downloaded lap\n"}
+,{"stream_name":"stdout","time":724.733765835,"data":"Prepared 1 package in 70ms\n"}
+,{"stream_name":"stdout","time":724.733769931,"data":"Installed 1 package in 1ms\n"}
+,{"stream_name":"stdout","time":724.733773993,"data":" + lap==0.5.14\n"}
+,{"stream_name":"stdout","time":724.733778019,"data":"\n"}
+,{"stream_name":"stdout","time":724.733792051,"data":"\u001b[31m\u001b[1mrequirements:\u001b[0m AutoUpdate success ✅ 0.7s\n"}
+,{"stream_name":"stdout","time":724.734343071,"data":"WARNING ⚠️ \u001b[31m\u001b[1mrequirements:\u001b[0m \u001b[1mRestart runtime or rerun command for updates to take effect\u001b[0m\n"}
+,{"stream_name":"stdout","time":724.734361116,"data":"\n"}
+,{"stream_name":"stdout","time":840.083020123,"data":"22:38:59 [0.23h]   tracks yolov8n: 40626 boxes\n"}
+,{"stream_name":"stdout","time":840.794181574,"data":"\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8s.pt to 'yolov8s.pt': 3% ──────────── 794.1KB/21.5MB 7.7MB/s 0.1s\u003c2.7s\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8s.pt to 'yolov8s.pt': 9% ━─────────── 2.0/21.5MB 12.7MB/s 0.2s\u003c1.5s\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8s.pt to 'yolov8s.pt': 18% ━━────────── 4.0/21.5MB 19.7MB/s 0.3s\u003c0.9s\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8s.pt to 'yolov8s.pt': 33% ━━━╸──────── 7.1/21.5MB 30.8MB/s 0.4s\u003c0.5s\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8s.pt to 'yolov8s.pt': 54% ━━━━━━╸───── 11.8/21.5MB 46.4MB/s 0.5s\u003c0.2s\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8s.pt to 'yolov8s.pt': 88% ━━━━━━━━━━╸─ 19.0/21.5MB 72.6MB/s 0.6s\u003c0.0s\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8s.pt to 'yolov8s.pt': 100% ━━━━━━━━━━━━ 21.5MB 34.3MB/s 0.6s\n"}
+,{"stream_name":"stdout","time":1003.907753205,"data":"22:41:43 [0.27h]   dets yolov8s: 215856 boxes, median 4.6 ms\n"}
+,{"stream_name":"stdout","time":1083.022985613,"data":"22:43:02 [0.29h]   tta yolov8s: 41364 boxes\n"}
+,{"stream_name":"stdout","time":1198.89521013,"data":"22:44:58 [0.33h]   tracks yolov8s: 47526 boxes\n"}
+,{"stream_name":"stdout","time":1199.240987327,"data":"\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11n.pt to 'yolo11n.pt': 14% ━╸────────── 768.0KB/5.4MB 7.4MB/s 0.1s\u003c0.6s\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11n.pt to 'yolo11n.pt': 37% ━━━━──────── 2.0/5.4MB 12.2MB/s 0.2s\u003c0.3s\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11n.pt to 'yolo11n.pt': 72% ━━━━━━━━╸─── 3.9/5.4MB 19.0MB/s 0.3s\u003c0.1s\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11n.pt to 'yolo11n.pt': 100% ━━━━━━━━━━━━ 5.4MB 14.9MB/s 0.4s\n"}
+,{"stream_name":"stdout","time":1346.378276678,"data":"22:47:26 [0.37h]   dets yolo11n: 253807 boxes, median 2.3 ms\n"}
+,{"stream_name":"stdout","time":1422.247040385,"data":"22:48:41 [0.39h]   tta yolo11n: 37268 boxes\n"}
+,{"stream_name":"stdout","time":1546.500079111,"data":"22:50:46 [0.42h]   tracks yolo11n: 39957 boxes\n"}
+,{"stream_name":"stdout","time":1546.855589426,"data":"\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.pt to 'yolo26n.pt': 14% ━╸────────── 768.0KB/5.3MB 7.5MB/s 0.1s\u003c0.6s\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.pt to 'yolo26n.pt': 38% ━━━━╸─────── 2.0/5.3MB 12.7MB/s 0.2s\u003c0.3s\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.pt to 'yolo26n.pt': 75% ━━━━━━━━━─── 4.0/5.3MB 19.3MB/s 0.3s\u003c0.1s\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.pt to 'yolo26n.pt': 100% ━━━━━━━━━━━━ 5.3MB 15.2MB/s 0.3s\n"}
+,{"stream_name":"stdout","time":1693.21121139,"data":"22:53:12 [0.46h]   dets yolo26n: 238471 boxes, median 2.3 ms\n"}
+,{"stream_name":"stdout","time":1770.345974005,"data":"22:54:30 [0.49h]   tta yolo26n: 32937 boxes\n"}
+,{"stream_name":"stdout","time":1900.353076115,"data":"22:56:40 [0.52h]   tracks yolo26n: 36245 boxes\n"}
+,{"stream_name":"stdout","time":2010.687842791,"data":"22:58:30 [0.55h]   faithfulness car: 100 detections\n"}
+,{"stream_name":"stdout","time":2103.639361383,"data":"23:00:03 [0.58h]   faithfulness person: 100 detections\n"}
+,{"stream_name":"stdout","time":2196.086133286,"data":"23:01:35 [0.60h]   faithfulness bicycle: 100 detections\n"}
+,{"stream_name":"stdout","time":2321.499941909,"data":"23:03:41 [0.64h]   dets yolov8n_320: 152294 boxes, median 0.8 ms\n"}
+,{"stream_name":"stdout","time":2542.291150134,"data":"23:07:22 [0.70h]   dets yolov8n_480: 220070 boxes, median 1.7 ms\n"}
+,{"stream_name":"stdout","time":2901.122014267,"data":"23:13:20 [0.80h]   dets yolov8n_960: 315074 boxes, median 4.4 ms\n"}
+,{"stream_name":"stdout","time":3195.463145438,"data":"23:18:15 [0.88h]   dets yolov8n_1280: 350510 boxes, median 5.8 ms\n"}
+,{"stream_name":"stdout","time":3432.837783428,"data":"23:22:12 [0.95h]   dets yolo26n_320: 153649 boxes, median 0.9 ms\n"}
+,{"stream_name":"stdout","time":3654.093199484,"data":"23:25:53 [1.01h]   dets yolo26n_480: 209697 boxes, median 1.3 ms\n"}
+,{"stream_name":"stdout","time":4013.456195509,"data":"23:31:53 [1.11h]   dets yolo26n_960: 263996 boxes, median 4.5 ms\n"}
+,{"stream_name":"stdout","time":4326.172059392,"data":"23:37:05 [1.20h]   dets yolo26n_1280: 287057 boxes, median 5.8 ms\n"}
+,{"stream_name":"stdout","time":4487.559909732,"data":"23:39:47 [1.24h] Intel video done\n"}
+,{"stream_name":"stdout","time":7712.975443262,"data":"00:33:32 [2.14h] analysis written\n"}
+,{"stream_name":"stdout","time":7712.975483194,"data":"00:33:32 [2.14h] ALL DONE\n"}
+,{"stream_name":"stderr","time":7719.281970485,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":7719.282021338,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":7719.449874896,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":7719.449905067,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":7720.366176579,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":7720.470742847,"data":"[NbConvertApp] Writing 54667 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":7723.676859777,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":7724.567562679,"data":"[NbConvertApp] Writing 539916 bytes to __results__.html\n"}
+]
