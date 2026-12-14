@@ -42,8 +42,8 @@ Also, the Kaggle copy of KITTI names sitting people `Person`, so the planned rul
 | `results/` | Output of the first run, with two warning files |
 | `tracking_fix/`, `eigencam_fix/` | The two repeats: note, code, notebook, output and log. The Eigen-CAM notebook has `detections.csv` written into it; its script has only a placeholder there. |
 | `analysis/` | Final statistics and the scripts that make them |
-| `figures/` | Script and files for Figures 1–6 |
-| `make_gt.py` | Builds the annotation table from the KITTI labels |
+| `figures/` | Scripts and files for Figures 1–11 and S1–S4. Figures 1–3 are drawings with invented example values; all others are plotted from the saved results. |
+| `make_gt.py` | Builds the annotation tables from the KITTI labels |
 | `run_analysis.py` | Repeats every step in `analysis/` |
 | `verify_results.py` | Quick check of the main numbers |
 
@@ -64,10 +64,11 @@ python verify_results.py
 ```
 python make_gt.py path/to/training/label_02
 python run_analysis.py
+python figures/make_diagrams.py
 python figures/make_figures.py
 ```
 
-`run_analysis.py` overwrites the files in `analysis/`. `tracking_fix/test_guard.py` and `eigencam_fix/test_local.py` are small tests; run each from its own folder. The first one also needs `results/gt.csv.gz`.
+`run_analysis.py` overwrites the files in `analysis/`. It ends with two added steps: `extra_figures.py` (post hoc breakdowns for the figures, with no new tests) and `check_equations.py` (recomputes saved results from the article's equations). The figure scripts also write large EPS and TIFF files; set `DRAFT=1` to write PNG only. `tracking_fix/test_guard.py` and `eigencam_fix/test_local.py` are small tests; run each from its own folder. The first one also needs `results/gt.csv.gz`.
 
 ## Repeat the model runs
 
